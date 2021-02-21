@@ -51,4 +51,4 @@ REACT_APP_NETLESS_APP_ID=<YOUR NETLESS APPID>
    npm run pack:npm
    ```
 
-成功运行结束后会生成一个 dist 目录，里面包含一个edu_sdk.bundle.js文件
+成功运行结束后会生成一个 dist 目录，里面包含一个edu_sdk.bundle.js文件即为Classroom SDK
