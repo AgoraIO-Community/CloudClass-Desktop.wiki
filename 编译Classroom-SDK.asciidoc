@@ -1,4 +1,5 @@
 # 我是否真的需要自己编译Classroom SDK?
+
 - 我们已经在[npm](https://www.npmjs.com/package/agora-classroom-sdk)上发布了完整的Classroom SDK，该版本会不断迭代改良，并逐步开放订制能力，如果有目前SDK无法实现的功能，可以和我们的技术支持联系了解后续的版本规划，通过Classroom SDK集成可以在今后可以通过简单的升级获取更丰富的功能与更良好的体验，我们建议使用原版Classroom SDK集成
 - 如果你确认当前版本与未来版本规划无法满足你的要求，我们的Classroom SDK是完全开源的，你可以自行开发调试后编译Classroom SDK，自行修改编译可能会影响课堂体验，在将来升级SDK时也需要重新做相关的适配
 
