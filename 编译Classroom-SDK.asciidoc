@@ -11,7 +11,7 @@
   ```bash
 # CONFIGS PROVIDED BY YOU
 REACT_APP_AGORA_APP_ID=<YOUR APPID>
-REACT_APP_NETLESS_APP_ID=<YOUR NETLESS APPID>
+REACT_APP_AGORA_APP_CERTIFICATE=<YOUR CERTIFICATE>
   ```
 
 - 中国区客户推荐使用以下方式安装 npm 依赖包和 electron & node-sass 加速
@@ -48,7 +48,7 @@ REACT_APP_NETLESS_APP_ID=<YOUR NETLESS APPID>
    ```
 3. 生成Classroom SDK 
    ```
-   npm run pack:npm
+   npm run pack:classroom:sdk
    ```
 
 成功运行结束后会生成一个 dist 目录，里面包含一个edu_sdk.bundle.js文件即为Classroom SDK
